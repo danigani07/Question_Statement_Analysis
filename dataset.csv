@@ -1,0 +1,21 @@
+sentence,label
+"    ""What is your name?""",question
+"    ""Where do you live?""",question
+"    ""Is it raining today?""",question
+"    ""How can I help you?""",question
+"    ""Do you like pizza?""",question
+"    ""Can you swim?""",question
+"    ""This is a beautiful day.""",statement
+"    ""She loves programming.""",statement
+"    ""I am going to the market.""",statement
+"    ""Python is a great language.""",statement
+"    ""The sun is shining.""",statement
+"    ""Why is the sky blue?""",question
+"    ""When will we meet?""",question
+"    ""I wonder where she went.""",statement
+"    ""He said he likes football.""",statement
+"    ""Can you tell me the time?""",question
+"    ""Do you have a pen?""",question
+"    ""She enjoys reading books.""",statement
+"    ""It was a great movie.""",statement
+"    ""How does this work?""",question
